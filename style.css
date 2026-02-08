@@ -83,5 +83,5 @@ button{
     margin-bottom: 0.6em;
 }
 button:hover {
-    background-color: #059669; /* darker green on hover */
+    background-color: #059669; 
 }
